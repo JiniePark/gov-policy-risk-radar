@@ -18,15 +18,32 @@ def check_gemini(api_key: str) -> tuple[str, str]:
         return "ERROR", "GEMINI_API_KEY 미설정"
     try:
         client = genai.Client(api_key=key)
-        resp = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents="Reply with OK only.",
-            config=types.GenerateContentConfig(max_output_tokens=5, temperature=0.0),
-        )
-        text = (resp.text or "").strip()
-        return "OK", f"Gemini API 인증 및 호출 정상 (응답: {text})"
+        candidates = []
+        for m in client.models.list():
+            name = (getattr(m, "name", "") or "").replace("models/", "").strip()
+            lower = name.lower()
+            if "flash" in lower and not any(s in lower for s in ("image", "audio", "tts", "embedding", "live")):
+                candidates.append(name)
+        candidates.sort(reverse=True)
+        for fallback in ("gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-2.0-flash"):
+            if fallback not in candidates:
+                candidates.append(fallback)
+
+        last_err = ""
+        for model_name in candidates:
+            try:
+                resp = client.models.generate_content(
+                    model=model_name,
+                    contents="Reply with OK only.",
+                    config=types.GenerateContentConfig(max_output_tokens=5, temperature=0.0),
+                )
+                text = (resp.text or "").strip()
+                return "OK", f"모델 [{model_name}] 인증 및 호출 정상 (응답: {text})"
+            except Exception as e:
+                last_err = f"{type(e).__name__} - {str(e)[:70]}"
+        return "ERROR", f"사용 가능한 Flash 모델 호출 실패: {last_err}"
     except Exception as e:
-        return "ERROR", f"Gemini API 호출 실패: {type(e).__name__} - {str(e)[:80]}"
+        return "ERROR", f"Gemini API 초기화 실패: {type(e).__name__} - {str(e)[:80]}"
 
 
 def check_law_go_kr(oc: str) -> tuple[str, str]:
