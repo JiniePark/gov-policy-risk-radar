@@ -6,6 +6,15 @@ from google.genai import types
 
 from core.validator import verify_numeric_grounding
 
+PREFERRED_FLASH_MODELS = [
+    "gemini-3.5-flash",
+    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-2.5-flash",
+    "gemini-2.0-flash",
+]
+
 
 def build_gemini_client(gemini_api_key: str) -> Any:
     """표준 Gemini API 엔드포인트로 클라이언트 생성 (AIza 및 AQ. 키 모두 지원)"""
@@ -13,6 +22,31 @@ def build_gemini_client(gemini_api_key: str) -> Any:
     if not key:
         return None
     return genai.Client(api_key=key)
+
+
+def discover_available_flash_models(client: Any) -> List[str]:
+    """현재 API 키에서 호출 가능한 최신 Flash 모델 목록을 동적 탐색"""
+    discovered: List[str] = []
+    try:
+        for m in client.models.list():
+            raw_name = getattr(m, "name", "") or ""
+            short_name = raw_name.replace("models/", "").strip()
+            lower = short_name.lower()
+            if "flash" not in lower:
+                continue
+            if any(skip in lower for skip in ("image", "audio", "tts", "embedding", "live", "robotics", "computer-use")):
+                continue
+            discovered.append(short_name)
+    except Exception:
+        pass
+
+    discovered.sort(reverse=True)
+    merged: List[str] = []
+    for name in discovered + PREFERRED_FLASH_MODELS:
+        if name and name not in merged:
+            merged.append(name)
+    return merged
+
 
 def _rule_based_fallback_card(doc: Dict[str, Any], reason: str) -> Dict[str, Any]:
     return {
@@ -37,6 +71,7 @@ def analyze_single_doc(
     doc: Dict[str, Any],
     biz_profile: Dict[str, Any],
     run_mode: str,
+    model_state: Dict[str, Any],
 ) -> Dict[str, Any]:
     if client is None:
         return _rule_based_fallback_card(doc, "GEMINI_API_KEY 미설정")
@@ -76,31 +111,48 @@ def analyze_single_doc(
         "required": ["risk_level", "impact_summary", "target_entities", "key_dates", "recommended_action"],
     }
 
-    try:
-        response = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=response_schema,
-                temperature=0.1,
-            ),
-        )
-        parsed = json.loads(response.text)
-        merged = {
-            "doc_uid": doc["doc_uid"],
-            "title": doc["title"],
-            "source_name": doc["source_name"],
-            "domain": doc["domain"],
-            "change_status": doc.get("change_status", "NEW"),
-            "url": doc["url"],
-            **parsed,
-        }
-        return verify_numeric_grounding(merged, raw_text)
+    candidates = (
+        [model_state["active_model"]]
+        if model_state.get("active_model")
+        else model_state.get("candidates", PREFERRED_FLASH_MODELS)
+    )
 
-    except Exception as e:
-        print(f"[WARN] Gemini API 호출 실패 ({doc['doc_uid']}): {type(e).__name__} - {str(e)[:120]}")
-        return _rule_based_fallback_card(doc, f"Gemini API 장애 폴백({type(e).__name__})")
+    last_err: Exception | None = None
+    for model_name in candidates:
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=response_schema,
+                    temperature=0.1,
+                ),
+            )
+            if not model_state.get("active_model"):
+                model_state["active_model"] = model_name
+                print(f"[INFO] 활성 Gemini 모델 확정: {model_name}")
+
+            parsed = json.loads(response.text)
+            merged = {
+                "doc_uid": doc["doc_uid"],
+                "title": doc["title"],
+                "source_name": doc["source_name"],
+                "domain": doc["domain"],
+                "change_status": doc.get("change_status", "NEW"),
+                "url": doc["url"],
+                **parsed,
+            }
+            return verify_numeric_grounding(merged, raw_text)
+
+        except Exception as e:
+            last_err = e
+            continue
+
+    err_name = type(last_err).__name__ if last_err else "UnknownError"
+    err_msg = str(last_err)[:120] if last_err else ""
+    print(f"[WARN] Gemini API 호출 실패 ({doc['doc_uid']}): {err_name} - {err_msg}")
+    return _rule_based_fallback_card(doc, f"Gemini API 장애 폴백({err_name})")
 
 
 def analyze_documents(
@@ -111,11 +163,15 @@ def analyze_documents(
     max_llm_calls: int = 15,
 ) -> List[Dict[str, Any]]:
     client = build_gemini_client(gemini_api_key)
+    model_state: Dict[str, Any] = {
+        "active_model": None,
+        "candidates": discover_available_flash_models(client) if client else [],
+    }
     results: List[Dict[str, Any]] = []
 
     for idx, doc in enumerate(actionable_docs):
         if idx < max_llm_calls:
-            results.append(analyze_single_doc(client, doc, biz_profile, run_mode))
+            results.append(analyze_single_doc(client, doc, biz_profile, run_mode, model_state))
         else:
             results.append(_rule_based_fallback_card(doc, "일일 LLM 호출 상한 초과 폴백"))
     return results
