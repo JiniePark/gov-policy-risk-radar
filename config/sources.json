@@ -11,8 +11,8 @@
       "reachable_from_actions": true,
       "auth_env": "LAW_GO_KR_OC",
       "endpoint": "https://www.law.go.kr/DRF/lawSearch.do",
-      "pk_field": "법령일련번호",
-      "track_meta_fields": ["공포일자", "시행일자", "입법예고종료일"],
+      "pk_field": "입법예고일련번호",
+      "track_meta_fields": ["입법예고종료일", "시행일자", "공포일자"],
       "last_verified_at": "2026-12-15"
     },
     {
@@ -26,7 +26,7 @@
       "auth_env": "ASSEMBLY_API_KEY",
       "endpoint": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn",
       "pk_field": "BILL_ID",
-      "track_meta_fields": ["PROC_RESULT", "COMMITTEE_DT", "PROPOSE_DT"],
+      "track_meta_fields": ["PROC_RESULT", "COMMITTEE_DT"],
       "last_verified_at": "2026-12-15"
     },
     {
@@ -36,11 +36,11 @@
       "type": "api",
       "enabled": false,
       "verified": false,
-      "reachable_from_actions": null,
+      "reachable_from_actions": true,
       "auth_env": "DATA_GO_KR_KEY",
       "endpoint": "https://apis.data.go.kr/1170000/law/lawSearchList.do",
       "pk_field": "lsId",
-      "track_meta_fields": ["stYd", "edYd", "ancYd"],
+      "track_meta_fields": ["edYd", "stYd"],
       "last_verified_at": null
     },
     {
@@ -50,14 +50,14 @@
       "type": "rss",
       "enabled": false,
       "verified": false,
-      "reachable_from_actions": null,
+      "reachable_from_actions": false,
       "auth_env": null,
       "endpoint": "https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111",
       "pk_field": "link",
-      "track_meta_fields": ["pubDate", "enclosure"],
+      "track_meta_fields": ["pubDate"],
       "last_verified_at": null
     },
-{
+    {
       "id": "kftc_rss",
       "name": "공정거래위원회 보도자료/행정예고 (우회 RSS)",
       "domain": "공정거래·가맹",
@@ -106,7 +106,7 @@
       "type": "rss",
       "enabled": false,
       "verified": false,
-      "reachable_from_actions": null,
+      "reachable_from_actions": false,
       "auth_env": null,
       "endpoint": "https://eiec.kdi.re.kr/publish/naraRss.do",
       "pk_field": "link",
