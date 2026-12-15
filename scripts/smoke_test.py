@@ -16,19 +16,17 @@ def check_gemini(api_key: str) -> tuple[str, str]:
     key = (api_key or "").strip().strip('"').strip("'")
     if not key:
         return "ERROR", "GEMINI_API_KEY 미설정"
-    is_vertex = key.startswith("AQ.")
-    mode_label = "Vertex AI Express(AQ.)" if is_vertex else "Gemini Developer API(AIza)"
     try:
-        client = genai.Client(vertexai=True, api_key=key) if is_vertex else genai.Client(api_key=key)
+        client = genai.Client(api_key=key)
         resp = client.models.generate_content(
             model="gemini-2.5-flash",
             contents="Reply with OK only.",
             config=types.GenerateContentConfig(max_output_tokens=5, temperature=0.0),
         )
         text = (resp.text or "").strip()
-        return "OK", f"{mode_label} 인증 및 호출 정상 (응답: {text})"
+        return "OK", f"Gemini API 인증 및 호출 정상 (응답: {text})"
     except Exception as e:
-        return "ERROR", f"{mode_label} 호출 실패: {type(e).__name__} - {str(e)[:80]}"
+        return "ERROR", f"Gemini API 호출 실패: {type(e).__name__} - {str(e)[:80]}"
 
 
 def check_law_go_kr(oc: str) -> tuple[str, str]:
