@@ -1,0 +1,71 @@
+name: Gov Policy Risk Radar (Naver Mail)
+
+on:
+  schedule:
+    # 일간 브리핑: 평일 KST 07:35 (UTC 22:35, 일~목)
+    - cron: '35 22 * * 0-4'
+    # 주간 브리핑: 매주 월요일 KST 07:05 (UTC 22:05, 일요일)
+    - cron: '5 22 * * 0'
+    # 월간 브리핑: 매월 1일 KST 09:15 (UTC 00:15, 1일 — 말일 경계 오차 방지)
+    - cron: '15 0 1 * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '실행 모드 (auto / daily / weekly / monthly)'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - daily
+          - weekly
+          - monthly
+      dry_run:
+        description: '메일 발송 없이 수집·검증만 테스트'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: gov-policy-risk-radar-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Policy Risk Radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LAW_GO_KR_OC: ${{ secrets.LAW_GO_KR_OC }}
+          ASSEMBLY_API_KEY: ${{ secrets.ASSEMBLY_API_KEY }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          NAVER_USER: ${{ secrets.NAVER_USER }}
+          NAVER_APP_PASSWORD: ${{ secrets.NAVER_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          RUN_MODE: ${{ github.event.inputs.mode || 'auto' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python main.py
+
+      - name: Commit updated state and delivery logs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/state_history.json data/delivery_log.json
+          git diff --staged --quiet || (git commit -m "chore: update policy radar state [skip ci]" && git push)
