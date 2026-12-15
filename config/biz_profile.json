@@ -1,0 +1,22 @@
+{
+  "entity_types": ["individual", "corporation"],
+  "listed_status": "unlisted",
+  "industries": [
+    {
+      "ksic_prefix": "62",
+      "name": "소프트웨어 개발 및 공급업",
+      "keywords": ["AI", "인공지능", "플랫폼", "개인정보", "정보보호", "전자상거래"]
+    },
+    {
+      "ksic_prefix": "68",
+      "name": "부동산업·임대 및 개발",
+      "keywords": ["토지거래허가", "종부세", "양도세", "임대차", "재건축", "용적률", "PF"]
+    }
+  ],
+  "regions": ["서울특별시", "경기도"],
+  "watchlist_keywords": [
+    "법인세", "종합소득세", "부가가치세", "상속세", "증여세",
+    "자사주", "공개매수", "상장폐지", "배당소득", "금투세", "가상자산"
+  ],
+  "missing_profile_policy": "mark_needs_info"
+}
