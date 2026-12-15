@@ -25,6 +25,11 @@ on:
         required: false
         default: false
         type: boolean
+      smoke_test:
+        description: 'Phase 2 부처 RSS 도달성 진단(smoke_test.py) 실행'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: gov-policy-risk-radar-state
@@ -49,6 +54,15 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r requirements.txt
+
+      - name: Run Smoke Test (Optional)
+        if: ${{ github.event.inputs.smoke_test == 'true' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LAW_GO_KR_OC: ${{ secrets.LAW_GO_KR_OC }}
+          ASSEMBLY_API_KEY: ${{ secrets.ASSEMBLY_API_KEY }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python scripts/smoke_test.py || true
 
       - name: Run Policy Risk Radar
         env:
