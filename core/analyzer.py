@@ -8,17 +8,11 @@ from core.validator import verify_numeric_grounding
 
 
 def build_gemini_client(gemini_api_key: str) -> Any:
-    """
-    AQ. 접두사(Vertex AI Express/통합 인증 키)와 AIzaSy(표준 키)를
-    자동 판별하여 알맞은 엔드포인트로 Gemini 클라이언트를 생성
-    """
+    """표준 Gemini API 엔드포인트로 클라이언트 생성 (AIza 및 AQ. 키 모두 지원)"""
     key = (gemini_api_key or "").strip().strip('"').strip("'")
     if not key:
         return None
-    if key.startswith("AQ."):
-        return genai.Client(vertexai=True, api_key=key)
     return genai.Client(api_key=key)
-
 
 def _rule_based_fallback_card(doc: Dict[str, Any], reason: str) -> Dict[str, Any]:
     return {
