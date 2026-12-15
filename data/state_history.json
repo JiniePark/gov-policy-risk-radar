@@ -10,7 +10,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_86DFC476D6A342ACA5F2B282045A47": {
     "hash": "de7058d63b7209893844995dd5eb885a70d0715ee72180b88b025aad16291d03",
@@ -23,7 +23,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_3406616659474D7494813BD204A361": {
     "hash": "576fc27d78c5d8c447a916fb66c1c2cd999326b7a89fb405ad67b729e2594744",
@@ -36,7 +36,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_7E770BA92CAF447683EB2110584AF9": {
     "hash": "2a0952c2b95f64e288993a6087a620c915a88c939d52aa9a9e245cf482244fb3",
@@ -49,7 +49,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_878846AB7CF94CE0BDDA35789FD82D": {
     "hash": "050e2ed643fbee1101807a27a822ae3259b06526d4fe4dbf5ced107559a877f6",
@@ -62,7 +62,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_B2A5Y0H8F2G5F1E1M1K5J1K8I3Q5T0": {
     "hash": "d3e17b7da126cb32d2df5f93a3b4205635aae6da6dab56632a746e0d2624dd11",
@@ -75,7 +75,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_53C005601C464975AD908F3C2BAD13": {
     "hash": "8c9498fccef80a0996394520e8815bab09b3f1cbe1be2063330ee8f02c03529a",
@@ -88,7 +88,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_S2S6R0R9Z0A5Y1W6W4E1E4D7D3B9A5": {
     "hash": "9813d70e91bf4cc6b055b71ec48db6c70fb2732a9ba722391c1a2081832612c4",
@@ -101,7 +101,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_686A57AE67FC496DB64ACAB98C066E": {
     "hash": "ae04cdfa2da5178a6d372ed9de6e86e750724186e4152cf53ab53dbdf68c0b49",
@@ -114,7 +114,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_43F38158A1764C2B91E77ACF5F3B54": {
     "hash": "0b183aec2c2675d104cb0410dc40df96250cfc5d6f5b8ceef9217e1ef800c6b3",
@@ -127,7 +127,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_046A6B9CB50F40908C8613185E5763": {
     "hash": "08b806f340067d5ab875ee77f3d2e435167652cdc4daeca3d7d907f1b3bfa2b9",
@@ -140,7 +140,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_2998F97FCD9D4DD8B5A5D464FE63D0": {
     "hash": "fdb2ad7b38252ff40465114c9b6067e5095fcb4b0617c072f8b7a474613afa32",
@@ -153,7 +153,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_D3EEB50A217B4BE4A576602968E314": {
     "hash": "9495f5065eeac752ed81de8341451cb689a0004faafc5e628cf138c1d98193ba",
@@ -166,7 +166,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_731D3B754986428FA922EEF2C07407": {
     "hash": "bfd3404a67a3377e2abde2215bc39d1cb9f31b5bde26dbf5a4fd0b5a95636b0d",
@@ -179,7 +179,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_372B84A49D014FE7A68A9FD33C753D": {
     "hash": "b6d652b91715985636f860b653430e62d186478df5c6143fd60f05ff08523659",
@@ -192,7 +192,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_6E962340159A4C50A1DA5213CE1A7D": {
     "hash": "91e9052967954b221f27238e59ea2d3c47b17c349e28af730b887f233544d7db",
@@ -205,7 +205,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_C9A991938F024E9C9779AA057BD7CC": {
     "hash": "d336a68d61a84343a66d5113a4fa17447392376464fa0590a097d07f4c7a6f54",
@@ -218,7 +218,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_A7750A6C7A014763BDE0508A82A071": {
     "hash": "48416da03f9931e53b4953c9dee8e7248d2825c5a215f1eaed2b9dc75e8968a8",
@@ -231,7 +231,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_U2C6A0B9Z2A1Y1Z6H4H8G0E4F4D4E8": {
     "hash": "c8c483b858ceb0ee57f0706c2794e26dee2e5cca36110443f09cca8f08487f4e",
@@ -244,7 +244,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_CBE40B5E9A7F40658148AEF1866858": {
     "hash": "f99bd1589feaefaa90cddfd85c6e5673d2839095e3e57d4260075dfe73c1d2c1",
@@ -257,7 +257,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_C6969CDCC6D849858CF376CD744A00": {
     "hash": "b11329900107c6f2f5144962ca9b6191f76ec59e617c22f1b3c309aa278c9789",
@@ -270,7 +270,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_EDF6B0447C3A466AB52FF7BC63E81D": {
     "hash": "6680f97f092bd9b00f97993583ea547362c83983808f9140a5ead960a968369f",
@@ -283,7 +283,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_23F8ADFB8D7243B79D8E8A1147678A": {
     "hash": "2f5e8fdb554fc8dfc1a89ffea2dddea0e18a38666127ee18bc111e035a3d6827",
@@ -296,7 +296,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_40958836D7BE4FC7BC48C9F074E435": {
     "hash": "e023c16b4a85af65c0e57dd99c3dd13221c6fc6193ea2f0199bcdde48d9f8a88",
@@ -309,7 +309,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_05A667B9A6204EE88668772D96F746": {
     "hash": "7e736e7d1e3c74eac1d3a71f084846cb789222062a23ead29f2d8d1b9384b758",
@@ -322,7 +322,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_96687A8DC64B470686F330596DD932": {
     "hash": "db0bec39c6852cd2e6aa462c492bb35912b457611bce5b3d6ccd381055c7fb04",
@@ -335,7 +335,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_2A2ED3B160654491A036C8ECC7499C": {
     "hash": "8a6c70812f077a71092866432f4aa32a85da8420f70095acc4bb3b800fdaeb83",
@@ -348,7 +348,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_K2I6I0Q9R1P7Q1O1N4N3V5V2U7V7T5": {
     "hash": "b8ce7c202f3c937eff84a2599e199a4f6ec0a2bd95623073fc0218e00dc43927",
@@ -361,7 +361,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_575D69C991EB46509D19AD1BCAFC6C": {
     "hash": "ada2b808302ab2527787105efe9df952106e6ec26996afcbea6e1bcbbaf40111",
@@ -374,7 +374,7 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   },
   "assembly:PRC_687824D19010430195DB46FB0AB9E3": {
     "hash": "0afbb19b9b62beb693eb6266192b8cf2accb24d98b1206b12a5cb1ee9272d5d2",
@@ -387,6 +387,6 @@
     "legal_stage": "발의접수",
     "gate": "DROP",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-15T16:24:10.719903+09:00"
+    "updated_at": "2026-12-15T16:37:24.696499+09:00"
   }
 }
