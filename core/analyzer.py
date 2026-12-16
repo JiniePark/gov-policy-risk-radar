@@ -1,4 +1,5 @@
 import json
+import time
 from typing import Any, Dict, List
 
 from google import genai
@@ -117,37 +118,41 @@ def analyze_single_doc(
         else model_state.get("candidates", PREFERRED_FLASH_MODELS)
     )
 
-    last_err: Exception | None = None
+last_err: Exception | None = None
     for model_name in candidates:
-        try:
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    response_schema=response_schema,
-                    temperature=0.1,
-                ),
-            )
-            if not model_state.get("active_model"):
-                model_state["active_model"] = model_name
-                print(f"[INFO] 활성 Gemini 모델 확정: {model_name}")
+        for attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        response_schema=response_schema,
+                        temperature=0.1,
+                    ),
+                )
+                if not model_state.get("active_model"):
+                    model_state["active_model"] = model_name
+                    print(f"[INFO] 활성 Gemini 모델 확정: {model_name}")
 
-            parsed = json.loads(response.text)
-            merged = {
-                "doc_uid": doc["doc_uid"],
-                "title": doc["title"],
-                "source_name": doc["source_name"],
-                "domain": doc["domain"],
-                "change_status": doc.get("change_status", "NEW"),
-                "url": doc["url"],
-                **parsed,
-            }
-            return verify_numeric_grounding(merged, raw_text)
+                parsed = json.loads(response.text)
+                merged = {
+                    "doc_uid": doc["doc_uid"],
+                    "title": doc["title"],
+                    "source_name": doc["source_name"],
+                    "domain": doc["domain"],
+                    "change_status": doc.get("change_status", "NEW"),
+                    "url": doc["url"],
+                    **parsed,
+                }
+                return verify_numeric_grounding(merged, raw_text)
 
-        except Exception as e:
-            last_err = e
-            continue
+            except Exception as e:
+                last_err = e
+                if attempt == 0 and "ServerError" in type(e).__name__:
+                    time.sleep(2)
+                    continue
+                break
 
     err_name = type(last_err).__name__ if last_err else "UnknownError"
     err_msg = str(last_err)[:120] if last_err else ""
