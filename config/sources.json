@@ -13,7 +13,7 @@
       "endpoint": "https://www.law.go.kr/DRF/lawSearch.do",
       "pk_field": "입법예고일련번호",
       "track_meta_fields": ["입법예고종료일", "시행일자", "공포일자"],
-      "last_verified_at": "2026-12-15"
+      "last_verified_at": "2026-12-16"
     },
     {
       "id": "assembly_bill_info",
@@ -27,7 +27,7 @@
       "endpoint": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn",
       "pk_field": "BILL_ID",
       "track_meta_fields": ["PROC_RESULT", "COMMITTEE_DT"],
-      "last_verified_at": "2026-12-15"
+      "last_verified_at": "2026-12-16"
     },
     {
       "id": "data_go_kr_lawmaking",
@@ -66,10 +66,10 @@
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Aftc.go.kr+OR+site%3Akorea.kr)+%22%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C%22&hl=ko&gl=KR&ceid=KR%3Ako",
+      "endpoint": "https://news.google.com/rss/search?q=(site%3Aftc.go.kr+OR+(site%3Akorea.kr+intitle%3A%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
       "pk_field": "link",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-15"
+      "last_verified_at": "2026-12-16"
     },
     {
       "id": "nts_moef_rss",
@@ -80,10 +80,10 @@
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Ants.go.kr+OR+site%3Amoef.go.kr+OR+site%3Akorea.kr)+(%22%EA%B5%AD%EC%84%B8%EC%B2%AD%22+OR+%22%EA%B8%B0%ED%9A%8D%EC%9E%AC%EC%A0%95%EB%B6%80%22)&hl=ko&gl=KR&ceid=KR%3Ako",
+      "endpoint": "https://news.google.com/rss/search?q=(site%3Ants.go.kr+OR+site%3Amoef.go.kr+OR+(site%3Akorea.kr+(intitle%3A%EA%B5%AD%EC%84%B8%EC%B2%AD+OR+intitle%3A%EA%B8%B0%ED%9A%8D%EC%9E%AC%EC%A0%95%EB%B6%80+OR+intitle%3A%EC%84%B8%EB%B2%95+OR+intitle%3A%EC%A2%85%EB%B6%80%EC%84%B8+OR+intitle%3A%EC%96%91%EB%8F%84%EC%84%B8)))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
       "pk_field": "link",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-15"
+      "last_verified_at": "2026-12-16"
     },
     {
       "id": "molit_me_rss",
@@ -94,10 +94,10 @@
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Amolit.go.kr+OR+site%3Akorea.kr)+%22%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%22&hl=ko&gl=KR&ceid=KR%3Ako",
+      "endpoint": "https://news.google.com/rss/search?q=(site%3Amolit.go.kr+OR+(site%3Akorea.kr+(intitle%3A%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80+OR+intitle%3A%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80+OR+intitle%3A%EA%B3%B5%EC%8B%9C%EA%B0%80%EA%B2%A9+OR+intitle%3A%EC%9E%AC%EA%B1%B4%EC%B6%95)))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
       "pk_field": "link",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-15"
+      "last_verified_at": "2026-12-16"
     },
     {
       "id": "kdi_eiec_rss",
