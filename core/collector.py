@@ -1,4 +1,5 @@
 import io
+import time
 import json
 import urllib.parse
 import zipfile
@@ -229,6 +230,18 @@ def _collect_data_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, 
     return docs
 
 
+PORTAL_HOME_TITLES = {
+    "국토교통부",
+    "공정거래위원회",
+    "국세청",
+    "국세청 홈택스",
+    "국세청 홈택스 - 메인",
+    "대한민국 정책브리핑",
+    "재정경제부",
+    "기획재정부",
+}
+
+
 def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
     r = requests.get(source["endpoint"], headers=DEFAULT_HEADERS, timeout=15)
     if r.status_code in (401, 403, 406):
@@ -236,14 +249,31 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
     r.raise_for_status()
 
     feed = feedparser.parse(r.content)
+    is_google_news = "news.google.com" in source["endpoint"]
     docs: List[Dict[str, Any]] = []
+
     for entry in feed.entries[:20]:
         link = str(entry.get("link") or "").strip()
         title = str(entry.get("title") or "").strip()
         if not link or not title:
             continue
-        summary = extract_text_from_html(entry.get("summary", "") or entry.get("description", ""))
-        pub_date = str(entry.get("published") or entry.get("updated") or "").strip()
+
+        core_title = title.split(" - ")[0].strip()
+        if core_title in PORTAL_HOME_TITLES:
+            continue
+
+        parsed_dt = entry.get("published_parsed") or entry.get("updated_parsed")
+        if parsed_dt:
+            pub_date = time.strftime("%Y-%m-%d", parsed_dt)
+        else:
+            pub_date = str(entry.get("published") or entry.get("updated") or "").strip()
+
+        if is_google_news:
+            body = f"게시일: {pub_date} | 제목: {title}"
+        else:
+            summary = extract_text_from_html(entry.get("summary", "") or entry.get("description", ""))
+            body = f"게시일: {pub_date} | 내용: {summary[:2000]}"
+
         enclosures = entry.get("enclosures", [])
         att_name = enclosures[0].get("href", "").split("/")[-1] if enclosures else ""
         att_size = str(enclosures[0].get("length", "")) if enclosures else ""
@@ -254,7 +284,7 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
             "source_name": source["name"],
             "domain": source["domain"],
             "title": title,
-            "body": f"게시일: {pub_date} | 내용: {summary[:2000]}",
+            "body": body,
             "deadline_date": "",
             "effective_date": "",
             "attachment_name": att_name,
