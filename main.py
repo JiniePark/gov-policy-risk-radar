@@ -1,4 +1,5 @@
 import html
+import re
 import json
 import os
 import smtplib
@@ -198,7 +199,17 @@ def main() -> None:
     env_map = dict(os.environ)
     watchlist_keywords = biz_profile.get("watchlist_keywords", [])
     health_rows: List[Dict[str, str]] = []
-    actionable_docs: List[Dict[str, Any]] = []
+   deduped_docs: List[Dict[str, Any]] = []
+    seen_title_keys = set()
+    for d in actionable_docs:
+        core_t = d.get("title", "").split(" - ")[0]
+        norm_key = re.sub(r"[\s·…\-\[\]\"'.,()]", "", core_t)[:22]
+        if norm_key and norm_key in seen_title_keys:
+            continue
+        if norm_key:
+            seen_title_keys.add(norm_key)
+        deduped_docs.append(d)
+    actionable_docs = deduped_docs
     watchlist_docs: List[Dict[str, Any]] = []
 
     for src in sources_cfg.get("sources", []):
