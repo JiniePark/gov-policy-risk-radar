@@ -8,10 +8,11 @@ from google.genai import types
 from core.validator import verify_numeric_grounding
 
 PREFERRED_FLASH_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
     "gemini-3.5-flash",
     "gemini-3-flash-preview",
-    "gemini-3.6-flash",
-    "gemini-3.7-flash",
     "gemini-2.5-flash",
     "gemini-2.0-flash",
 ]
@@ -118,7 +119,7 @@ def analyze_single_doc(
         else model_state.get("candidates", PREFERRED_FLASH_MODELS)
     )
 
-last_err: Exception | None = None
+    last_err: Exception | None = None
     for model_name in candidates:
         for attempt in range(2):
             try:
