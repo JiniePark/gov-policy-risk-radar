@@ -19,5 +19,12 @@
     "mode": "daily",
     "analyzed_count": 11,
     "watchlist_count": 0
+  },
+  "daily:2026-12-22": {
+    "sent": true,
+    "sent_at": "2026-12-22T08:09:06.296279+09:00",
+    "mode": "daily",
+    "analyzed_count": 5,
+    "watchlist_count": 0
   }
 }
