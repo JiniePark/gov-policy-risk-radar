@@ -30,6 +30,11 @@ on:
         required: false
         default: false
         type: boolean
+      force_send:
+        description: '발송 장부 무시하고 [검증] 메일 강제 발송 (dry_run 해제 필요, 상태·장부 미변경)'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: gov-policy-risk-radar-state
@@ -75,6 +80,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           RUN_MODE: ${{ github.event.inputs.mode || 'auto' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          FORCE_SEND: ${{ github.event.inputs.force_send || 'false' }}
         run: python main.py
 
       - name: Commit updated state and delivery logs
