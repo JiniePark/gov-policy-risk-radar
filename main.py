@@ -35,14 +35,23 @@ def save_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def resolve_run_mode(raw_mode: str, now_kst: datetime) -> str:
+def normalize_title_key(title: str) -> str:
+    core_t = (title or "").split(" - ")[0].strip()
+    return re.sub(r"[\s·…\-\[\]\"'.,()]", "", core_t)[:28]
+
+
+def resolve_run_mode(raw_mode: str, now_kst: datetime, delivery_log: Dict[str, Any]) -> str:
     mode = (raw_mode or "auto").strip().lower()
     if mode in ("daily", "weekly", "monthly"):
         return mode
-    if now_kst.day == 1 and now_kst.hour == 9:
+    monthly_key = f"monthly:{now_kst.strftime('%Y-%m')}"
+    if now_kst.day == 1 and now_kst.hour >= 9 and not delivery_log.get(monthly_key, {}).get("sent"):
         return "monthly"
-    if now_kst.weekday() == 0 and (now_kst.hour == 7 and now_kst.minute < 20):
-        return "weekly"
+    if now_kst.weekday() == 0 and now_kst.hour < 12:
+        iso_year, iso_week, _ = now_kst.isocalendar()
+        weekly_key = f"weekly:{iso_year}-W{iso_week:02d}"
+        if not delivery_log.get(weekly_key, {}).get("sent"):
+            return "weekly"
     return "daily"
 
 
@@ -181,20 +190,28 @@ def send_naver_mail(subject: str, html_body: str, user: str, app_pw: str, mail_t
 
 def main() -> None:
     now_kst = datetime.now(KST)
-    run_mode = resolve_run_mode(os.getenv("RUN_MODE", "auto"), now_kst)
-    dry_run = os.getenv("DRY_RUN", "false").strip().lower() == "true"
-    period_key = build_period_key(run_mode, now_kst)
-
     sources_cfg = load_json(SOURCES_PATH, {"sources": []})
     biz_profile = load_json(PROFILE_PATH, {})
     state_history: Dict[str, Any] = load_json(STATE_PATH, {})
     delivery_log: Dict[str, Any] = load_json(DELIVERY_PATH, {})
+
+    run_mode = resolve_run_mode(os.getenv("RUN_MODE", "auto"), now_kst, delivery_log)
+    dry_run = os.getenv("DRY_RUN", "false").strip().lower() == "true"
+    period_key = build_period_key(run_mode, now_kst)
 
     print(f"[INFO] 실행 모드: {run_mode} | 회차 키: {period_key} | DRY_RUN: {dry_run}")
 
     if not dry_run and delivery_log.get(period_key, {}).get("sent"):
         print(f"[SKIP] 이미 발송 완료된 회차({period_key})이므로 중복 발송을 방지하고 종료합니다.")
         return
+
+    # 전일 기수집 제목 키를 사전 확보해 URL이 바뀐 동일 기사 교차 중복을 차단
+    prev_title_keys = {
+        normalize_title_key(v.get("title", ""))
+        for v in state_history.values()
+        if isinstance(v, dict) and v.get("title")
+    }
+    today_title_keys = set()
 
     env_map = dict(os.environ)
     watchlist_keywords = biz_profile.get("watchlist_keywords", [])
@@ -215,10 +232,13 @@ def main() -> None:
         code, label, docs = collect_from_source(src, env_map)
         new_cnt = 0
         upd_cnt = 0
+        act_cnt = 0
+        wl_cnt = 0
 
         for doc in docs:
             change_status, new_hash = classify_change_status(doc, state_history)
             gate = apply_political_noise_gate(doc, watchlist_keywords, today=now_kst.date())
+            t_key = normalize_title_key(doc.get("title", ""))
 
             state_history[doc["doc_uid"]] = {
                 "hash": new_hash,
@@ -235,22 +255,33 @@ def main() -> None:
             }
 
             if change_status in ("NEW", "UPDATED"):
-                doc["change_status"] = change_status
                 if change_status == "NEW":
                     new_cnt += 1
+                    if t_key and (t_key in prev_title_keys or t_key in today_title_keys):
+                        continue
                 else:
                     upd_cnt += 1
+                    if t_key and t_key in today_title_keys:
+                        continue
 
+                if t_key:
+                    today_title_keys.add(t_key)
+
+                doc["change_status"] = change_status
                 if gate == "ACTIONABLE":
                     actionable_docs.append(doc)
+                    act_cnt += 1
                 elif gate == "WATCHLIST":
                     watchlist_docs.append(doc)
+                    wl_cnt += 1
 
         if code == "OK":
             if new_cnt == 0 and upd_cnt == 0:
                 label = "OK(변동 없음)"
+            elif src.get("domain") == "입법·정치일정":
+                label = f"OK(신규 {new_cnt}건 · 분석 {act_cnt}건 · Watchlist {wl_cnt}건)"
             else:
-                label = f"OK(신규 {new_cnt}건, 변경 {upd_cnt}건)"
+                label = f"OK(분석 {act_cnt}건 / 원시 신규 {new_cnt}·변경 {upd_cnt})"
 
         health_rows.append({
             "name": src["name"],
@@ -263,18 +294,6 @@ def main() -> None:
     for row in health_rows:
         print(f"[HEALTH] {row['name']} -> {row['label']}")
     print("-" * 60)
-
-    deduped_docs: List[Dict[str, Any]] = []
-    seen_title_keys = set()
-    for d in actionable_docs:
-        core_t = d.get("title", "").split(" - ")[0]
-        norm_key = re.sub(r"[\s·…\-\[\]\"'.,()]", "", core_t)[:22]
-        if norm_key and norm_key in seen_title_keys:
-            continue
-        if norm_key:
-            seen_title_keys.add(norm_key)
-        deduped_docs.append(d)
-    actionable_docs = deduped_docs
 
     analyzed_cards = analyze_documents(
         actionable_docs=actionable_docs,
