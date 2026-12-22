@@ -14,8 +14,11 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 DEFAULT_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) GovPolicyRiskRadar/2.0"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) GovPolicyRiskRadar/2.0",
+    "Referer": "https://github.com/",
 }
+
+_LAW_AUTH_ERROR_KEYWORDS = ("인증에 실패", "검증에 실패", "미승인", "도메인주소")
 
 
 def extract_text_from_html(html: str) -> str:
@@ -73,58 +76,136 @@ def _format_ymd(raw: str) -> str:
     return str(raw or "").strip()
 
 
-def _collect_law_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, Any]]:
-    params = {"OC": api_key.strip(), "target": "lsPrea", "type": "JSON", "display": 25}
-    r = requests.get(source["endpoint"], params=params, headers=DEFAULT_HEADERS, timeout=20)
-    r.raise_for_status()
-    if "인증에 실패" in r.text or "미승인" in r.text:
-        raise RuntimeError("법제처 OC 인증 실패")
-
-    items: List[Dict[str, Any]] = []
+def _parse_law_go_kr_items(
+    text: str, root_key: str, item_key: str
+) -> Tuple[List[Dict[str, Any]], bool]:
+    """
+    법제처 API 응답(JSON 또는 XML) 파싱.
+    반환: (아이템 리스트, 정상 스키마 여부)
+    """
     try:
-        data = r.json()
-        raw_list = data.get("LsPreaSearch", {}).get("lsPrea", [])
-        if isinstance(raw_list, dict):
-            raw_list = [raw_list]
-        items = raw_list
+        data = json.loads(text)
+        if not isinstance(data, dict):
+            return [], False
+        section = data.get(root_key)
+        if isinstance(section, dict):
+            raw_list = section.get(item_key) or []
+            if isinstance(raw_list, dict):
+                raw_list = [raw_list]
+            if not isinstance(raw_list, list):
+                return [], False
+            return raw_list, True
+        return [], False
     except json.JSONDecodeError:
-        root = ET.fromstring(r.text)
-        for node in root.findall(".//lsPrea"):
-            items.append({child.tag: (child.text or "") for child in node})
+        try:
+            root = ET.fromstring(text)
+        except ET.ParseError as e:
+            raise RuntimeError(f"법제처 응답 파싱 실패: {e}")
 
-    docs: List[Dict[str, Any]] = []
-    for item in items:
-        pk = str(item.get("입법예고일련번호") or item.get("법령일련번호") or item.get("법령ID") or "")
-        title = str(item.get("법령명") or item.get("입법예고명") or "").strip()
-        if not pk or not title:
-            continue
-        dept = str(item.get("소관부처명") or "").strip()
-        eff_date = _format_ymd(item.get("시행일자", ""))
-        end_date = _format_ymd(item.get("입법예고종료일", ""))
-        pub_date = _format_ymd(item.get("공포일자", ""))
-        detail_path = str(item.get("법령상세링크") or "").strip()
-        url = f"https://www.law.go.kr{detail_path}" if detail_path.startswith("/") else (detail_path or "https://www.law.go.kr")
+        items = [
+            {child.tag: (child.text or "") for child in node}
+            for node in root.findall(f".//{item_key}")
+        ]
+        if not items and root.tag == "Response":
+            err_msg = (
+                root.findtext(".//msg") or root.findtext(".//result") or ""
+            ).strip()
+            if err_msg:
+                raise RuntimeError(f"법제처 XML 오류: {err_msg[:45]}")
+        return items, root.tag.lower() in (root_key.lower(), "lspresearch", "lawsearch")
 
-        body = (
-            f"소관부처: {dept} | 공포일자: {pub_date or '미정'} | "
-            f"시행일자: {eff_date or '미정'} | 입법예고종료일: {end_date or '미정'} | "
-            f"구분: {item.get('제개정구분명', '')}"
+
+def _collect_law_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, Any]]:
+    targets = [
+        ("lsPrea", "LsPreaSearch", "lsPrea", "정부입법예고"),
+        ("eflaw", "LawSearch", "law", "시행예정법령"),
+        ("law", "LawSearch", "law", "공포·개정법령"),
+    ]
+    non_empty_valid_response = False
+
+    for target, root_key, item_key, legal_stage in targets:
+        params = {
+            "OC": api_key.strip(),
+            "target": target,
+            "type": "JSON",
+            "display": 25,
+        }
+        r = requests.get(
+            source["endpoint"], params=params, headers=DEFAULT_HEADERS, timeout=20
         )
-        docs.append({
-            "doc_uid": f"law_go_kr:{pk}",
-            "source_id": source["id"],
-            "source_name": source["name"],
-            "domain": source["domain"],
-            "title": title,
-            "body": body,
-            "deadline_date": end_date,
-            "effective_date": eff_date,
-            "attachment_name": "",
-            "attachment_size": "",
-            "legal_stage": "정부입법예고",
-            "url": url,
-        })
-    return docs
+        r.raise_for_status()
+        body_text = (r.text or "").strip()
+
+        if not body_text:
+            continue
+
+        if any(msg in body_text for msg in _LAW_AUTH_ERROR_KEYWORDS):
+            raise RuntimeError("법제처 OC 인증/도메인 검증 실패")
+
+        items, is_valid_schema = _parse_law_go_kr_items(body_text, root_key, item_key)
+        if is_valid_schema:
+            non_empty_valid_response = True
+
+        docs: List[Dict[str, Any]] = []
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            pk = str(
+                item.get("입법예고일련번호")
+                or item.get("법령일련번호")
+                or item.get("법령ID")
+                or ""
+            ).strip()
+            title = str(
+                item.get("법령명")
+                or item.get("입법예고명")
+                or item.get("법령명한글")
+                or ""
+            ).strip()
+            if not pk or not title:
+                continue
+
+            dept = str(item.get("소관부처명") or "").strip()
+            eff_date = _format_ymd(item.get("시행일자", ""))
+            end_date = _format_ymd(item.get("입법예고종료일", ""))
+            pub_date = _format_ymd(item.get("공포일자", ""))
+            detail_path = str(item.get("법령상세링크") or "").strip()
+            url = (
+                f"https://www.law.go.kr{detail_path}"
+                if detail_path.startswith("/")
+                else (detail_path or "https://www.law.go.kr")
+            )
+            uid = (
+                f"law_go_kr:{pk}"
+                if target == "lsPrea"
+                else f"law_go_kr:{target}:{pk}"
+            )
+            body = (
+                f"소관부처: {dept} | 공포일자: {pub_date or '미정'} | "
+                f"시행일자: {eff_date or '미정'} | 입법예고종료일: {end_date or '미정'} | "
+                f"구분: {item.get('제개정구분명', '')}"
+            )
+            docs.append({
+                "doc_uid": uid,
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "domain": source["domain"],
+                "title": title,
+                "body": body,
+                "deadline_date": end_date,
+                "effective_date": eff_date,
+                "attachment_name": "",
+                "attachment_size": "",
+                "legal_stage": legal_stage,
+                "url": url,
+            })
+
+        if docs:
+            return docs
+
+    if not non_empty_valid_response:
+        raise RuntimeError("법제처 API 빈 응답/비정상 스키마(lsPrea·eflaw·law)")
+    return []
 
 
 def _collect_assembly(source: Dict[str, Any], api_key: str) -> List[Dict[str, Any]]:
@@ -132,12 +213,22 @@ def _collect_assembly(source: Dict[str, Any], api_key: str) -> List[Dict[str, An
     r = requests.get(source["endpoint"], params=params, headers=DEFAULT_HEADERS, timeout=20)
     r.raise_for_status()
     data = r.json()
-    if "RESULT" in data and data["RESULT"].get("CODE") != "INFO-000":
-        raise RuntimeError(f"국회 API 오류: {data['RESULT'].get('MESSAGE')}")
+    result_node = data.get("RESULT")
+    if isinstance(result_node, dict) and result_node.get("CODE") != "INFO-000":
+        raise RuntimeError(f"국회 API 오류: {result_node.get('MESSAGE')}")
 
-    rows = data.get("nzmimeepazxkubdpn", [None, {}])[1].get("row", [])
+    table = data.get("nzmimeepazxkubdpn")
+    if isinstance(table, list) and len(table) >= 2 and isinstance(table[1], dict):
+        rows = table[1].get("row") or []
+    else:
+        rows = []
+    if not isinstance(rows, list):
+        rows = []
+
     docs: List[Dict[str, Any]] = []
     for row in rows:
+        if not isinstance(row, dict):
+            continue
         bill_id = str(row.get("BILL_ID") or "").strip()
         title = str(row.get("BILL_NAME") or "").strip()
         if not bill_id or not title:
@@ -188,15 +279,19 @@ def _collect_data_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, 
     items: List[Dict[str, Any]] = []
     try:
         data = r.json()
-        body_node = data.get("response", {}).get("body", {}) or data.get("LawSearch", {})
-        raw_items = (
-            body_node.get("items", {}).get("item", [])
-            if isinstance(body_node.get("items"), dict)
-            else body_node.get("law", [])
+        body_node = (
+            (data.get("response") or {}).get("body")
+            or data.get("LawSearch")
+            or {}
         )
+        items_node = body_node.get("items")
+        if isinstance(items_node, dict):
+            raw_items = items_node.get("item") or []
+        else:
+            raw_items = body_node.get("law") or []
         if isinstance(raw_items, dict):
             raw_items = [raw_items]
-        items = raw_items
+        items = raw_items if isinstance(raw_items, list) else []
     except json.JSONDecodeError:
         root = ET.fromstring(r.text)
         for node in root.findall(".//item") + root.findall(".//law"):
@@ -204,6 +299,8 @@ def _collect_data_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, 
 
     docs: List[Dict[str, Any]] = []
     for item in items:
+        if not isinstance(item, dict):
+            continue
         ls_id = str(item.get("lsId") or item.get("법령일련번호") or item.get("ancNo") or "").strip()
         title = str(item.get("lsNm") or item.get("법령명") or "").strip()
         if not ls_id or not title:
@@ -230,6 +327,7 @@ def _collect_data_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, 
             "url": url,
         })
     return docs
+
 
 KST = timezone(timedelta(hours=9))
 
@@ -293,7 +391,7 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
         if not link or not title:
             continue
 
-        core_title = title.split(" - ")[0].strip()
+        core_title = title.rsplit(" - ", 1)[0].strip()
         if core_title in PORTAL_HOME_TITLES:
             continue
         if NOISE_TITLE_RE.search(title) or ARCHIVE_YEAR_TITLE_RE.search(core_title):
@@ -339,7 +437,6 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
             "url": link,
         })
     return docs
-
 
 
 def collect_from_source(
