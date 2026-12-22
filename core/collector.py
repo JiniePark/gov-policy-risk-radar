@@ -1,9 +1,11 @@
+import hashlib
 import io
-import time
 import json
+import re
 import urllib.parse
 import zipfile
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Tuple
 
 import feedparser
@@ -229,6 +231,7 @@ def _collect_data_go_kr(source: Dict[str, Any], api_key: str) -> List[Dict[str, 
         })
     return docs
 
+KST = timezone(timedelta(hours=9))
 
 PORTAL_HOME_TITLES = {
     "국토교통부",
@@ -239,20 +242,52 @@ PORTAL_HOME_TITLES = {
     "대한민국 정책브리핑",
     "재정경제부",
     "기획재정부",
+    "보도자료",
+    "공지·공고",
+    "국세정책/제도",
+    "연말정산",
+    "연말정산 종합 안내",
+    "신고시 유의사항",
+    "세액계산 흐름도",
+    "세액계산 흐름도 [개인]",
+    "세법집행기준",
+    "등록현황",
+    "세무서식",
+    "전체 해석례",
 }
+
+NOISE_TITLE_RE = re.compile(
+    r"(채용\s*공고|카드/한컷|영상\s*\||멀티미디어|일일\s*정례\s*브리핑|공모\s*직위|"
+    r"통신판매사업자조회|주소로\s*관할세무서|세금상식|납세안내|홈택스\s*AI\s*챗봇|"
+    r"우수\s*제품.*휴게소|달리는\s*국민신문고|클린농촌)"
+)
+
+ARCHIVE_YEAR_TITLE_RE = re.compile(
+    r"(?:^(?:19\d{2}|20(?:0\d|1\d|2[0-4]))년\s|\((?:19\d{2}|20(?:0\d|1\d|2[0-4]))(?:\.\d{1,2})?\)$)"
+)
+
+
+def _normalize_url(url: str) -> str:
+    parsed = urllib.parse.urlsplit(url)
+    qs = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+    return urllib.parse.urlunsplit(
+        (parsed.scheme, parsed.netloc, parsed.path, urllib.parse.urlencode(qs), parsed.fragment)
+    )
 
 
 def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
-    r = requests.get(source["endpoint"], headers=DEFAULT_HEADERS, timeout=15)
+    endpoint = _normalize_url(source["endpoint"])
+    r = requests.get(endpoint, headers=DEFAULT_HEADERS, timeout=15)
     if r.status_code in (401, 403, 406):
         raise PermissionError(f"HTTP {r.status_code} 해외 IP 차단")
     r.raise_for_status()
 
     feed = feedparser.parse(r.content)
-    is_google_news = "news.google.com" in source["endpoint"]
+    is_google_news = "news.google.com" in endpoint
+    today_kst = datetime.now(KST).date()
     docs: List[Dict[str, Any]] = []
 
-    for entry in feed.entries[:20]:
+    for entry in feed.entries[:25]:
         link = str(entry.get("link") or "").strip()
         title = str(entry.get("title") or "").strip()
         if not link or not title:
@@ -261,16 +296,27 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
         core_title = title.split(" - ")[0].strip()
         if core_title in PORTAL_HOME_TITLES:
             continue
+        if NOISE_TITLE_RE.search(title) or ARCHIVE_YEAR_TITLE_RE.search(core_title):
+            continue
 
         parsed_dt = entry.get("published_parsed") or entry.get("updated_parsed")
+        pub_date = ""
         if parsed_dt:
-            pub_date = time.strftime("%Y-%m-%d", parsed_dt)
-        else:
-            pub_date = str(entry.get("published") or entry.get("updated") or "").strip()
+            pub_dt_kst = datetime(*parsed_dt[:6], tzinfo=timezone.utc).astimezone(KST).date()
+            if (today_kst - pub_dt_kst).days > 3:
+                continue
+            pub_date = pub_dt_kst.strftime("%Y-%m-%d")
+        elif is_google_news:
+            continue
 
         if is_google_news:
-            body = f"게시일: {pub_date} | 제목: {title}"
+            # 구글 뉴스 RSS는 리다이렉트 URL 변동이 잦으므로 정규화 제목 해시를 고유 키로 사용
+            norm_uid_key = re.sub(r"[\s·…\-\[\]\"'.,()]", "", core_title)[:45]
+            uid_hash = hashlib.sha1(norm_uid_key.encode("utf-8")).hexdigest()[:16]
+            doc_uid = f"{source['id']}:gn:{uid_hash}"
+            body = f"게시일: {pub_date} | 제목: {title} | 유형: 제목 기반(원문 미수집)"
         else:
+            doc_uid = f"{source['id']}:{link}"
             summary = extract_text_from_html(entry.get("summary", "") or entry.get("description", ""))
             body = f"게시일: {pub_date} | 내용: {summary[:2000]}"
 
@@ -279,7 +325,7 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
         att_size = str(enclosures[0].get("length", "")) if enclosures else ""
 
         docs.append({
-            "doc_uid": f"{source['id']}:{link}",
+            "doc_uid": doc_uid,
             "source_id": source["id"],
             "source_name": source["name"],
             "domain": source["domain"],
@@ -293,6 +339,7 @@ def _collect_rss(source: Dict[str, Any]) -> List[Dict[str, Any]]:
             "url": link,
         })
     return docs
+
 
 
 def collect_from_source(
