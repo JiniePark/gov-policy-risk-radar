@@ -36,7 +36,7 @@ def save_json(path: Path, data: Any) -> None:
 
 
 def normalize_title_key(title: str) -> str:
-    core_t = (title or "").split(" - ")[0].strip()
+    core_t = (title or "").rsplit(" - ", 1)[0].strip()
     return re.sub(r"[\s·…\-\[\]\"'.,()]", "", core_t)[:28]
 
 
@@ -70,9 +70,20 @@ def render_email_html(
     health_rows: List[Dict[str, str]],
     analyzed_cards: List[Dict[str, Any]],
     watchlist_docs: List[Dict[str, Any]],
+    is_test: bool = False,
 ) -> str:
     mode_title = {"daily": "일간", "weekly": "주간", "monthly": "월간"}.get(mode, "일간")
     date_str = now_kst.strftime("%Y-%m-%d %H:%M KST")
+
+    test_banner = (
+        "<div style='margin-bottom:16px;padding:10px 12px;background:#fef3c7;border:1px solid #f59e0b;"
+        "border-radius:6px;font-size:12px;color:#92400e;'>"
+        "<strong>[검증 발송]</strong> 발송 장부 중복 차단을 우회해 실행한 테스트 메일입니다. "
+        "state_history.json 및 delivery_log.json은 변경되지 않았습니다."
+        "</div>"
+        if is_test
+        else ""
+    )
 
     status_badge_color = {
         "OK": "#166534",
@@ -96,7 +107,7 @@ def render_email_html(
     if not analyzed_cards:
         cards_html = """
         <div style="padding:16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;color:#475569;">
-          금일 새롭게 탐지되거나 기한·첨부가 변경된 주요 정책·입법 건이 없습니다. 상단 헬스 리포트에서 기관별 수집 상태를 확인하세요.
+          금일 새롭게 탐지되거나 기한·첨부가 변경된 주요 정책·입법 건이 없습니다. 상단 헬스 리포트에서 기관별 수집 건수 및 상태를 확인하세요.
         </div>
         """
     else:
@@ -144,7 +155,8 @@ def render_email_html(
     <body style="font-family:'Malgun Gothic',Arial,sans-serif;max-width:760px;margin:0 auto;padding:20px;color:#1e293b;background:#f1f5f9;">
       <div style="background:#ffffff;padding:24px;border-radius:10px;border:1px solid #cbd5e1;">
         <h2 style="margin:0 0 6px 0;color:#0f172a;">[Gov Policy Risk Radar] {mode_title} 정책·세제 리스크 브리핑</h2>
-        <div style="font-size:12px;color:#64748b;margin-bottom:20px;">생성 시각: {date_str}</div>
+        <div style="font-size:12px;color:#64748b;margin-bottom:16px;">생성 시각: {date_str}</div>
+        {test_banner}
 
         <h3 style="font-size:15px;color:#0f172a;margin-bottom:8px;">1. 기관별 수집 헬스 리포트 (Silent Failure Zero)</h3>
         <table style="width:100%;border-collapse:collapse;font-size:13px;margin-bottom:24px;">
@@ -197,11 +209,15 @@ def main() -> None:
 
     run_mode = resolve_run_mode(os.getenv("RUN_MODE", "auto"), now_kst, delivery_log)
     dry_run = os.getenv("DRY_RUN", "false").strip().lower() == "true"
+    force_send = os.getenv("FORCE_SEND", "false").strip().lower() == "true"
     period_key = build_period_key(run_mode, now_kst)
 
-    print(f"[INFO] 실행 모드: {run_mode} | 회차 키: {period_key} | DRY_RUN: {dry_run}")
+    print(
+        f"[INFO] 실행 모드: {run_mode} | 회차 키: {period_key} | "
+        f"DRY_RUN: {dry_run} | FORCE_SEND: {force_send}"
+    )
 
-    if not dry_run and delivery_log.get(period_key, {}).get("sent"):
+    if not dry_run and not force_send and delivery_log.get(period_key, {}).get("sent"):
         print(f"[SKIP] 이미 발송 완료된 회차({period_key})이므로 중복 발송을 방지하고 종료합니다.")
         return
 
@@ -277,11 +293,11 @@ def main() -> None:
 
         if code == "OK":
             if new_cnt == 0 and upd_cnt == 0:
-                label = "OK(변동 없음)"
+                label = f"OK(수집 {len(docs)}건 · 변동 없음)"
             elif src.get("domain") == "입법·정치일정":
-                label = f"OK(신규 {new_cnt}건 · 분석 {act_cnt}건 · Watchlist {wl_cnt}건)"
+                label = f"OK(수집 {len(docs)}건 · 신규 {new_cnt}건 · 분석 {act_cnt}건 · Watchlist {wl_cnt}건)"
             else:
-                label = f"OK(분석 {act_cnt}건 / 원시 신규 {new_cnt}·변경 {upd_cnt})"
+                label = f"OK(수집 {len(docs)}건 · 분석 {act_cnt}건 / 원시 신규 {new_cnt}·변경 {upd_cnt})"
 
         health_rows.append({
             "name": src["name"],
@@ -314,17 +330,20 @@ def main() -> None:
         health_rows=health_rows,
         analyzed_cards=analyzed_cards,
         watchlist_docs=watchlist_docs,
+        is_test=force_send and not dry_run,
     )
-
-    save_json(STATE_PATH, state_history)
 
     if dry_run:
         PREVIEW_PATH.write_text(html_body, encoding="utf-8")
-        print(f"[DRY_RUN] 메일 발송 생략. 미리보기 저장 완료: {PREVIEW_PATH}")
+        print(f"[DRY_RUN] 메일 발송 및 상태·장부 저장 생략. 미리보기 저장: {PREVIEW_PATH}")
         return
 
+    if not force_send:
+        save_json(STATE_PATH, state_history)
+
     mode_kr = {"daily": "일간", "weekly": "주간", "monthly": "월간"}.get(run_mode, "일간")
-    subject = f"[정책레이더·{mode_kr}] {now_kst.strftime('%Y-%m-%d')} 브리핑 (신규·변경 {len(analyzed_cards)}건)"
+    prefix = "[검증]" if force_send else ""
+    subject = f"{prefix}[정책레이더·{mode_kr}] {now_kst.strftime('%Y-%m-%d')} 브리핑 (신규·변경 {len(analyzed_cards)}건)"
 
     send_naver_mail(
         subject=subject,
@@ -333,6 +352,10 @@ def main() -> None:
         app_pw=os.getenv("NAVER_APP_PASSWORD", ""),
         mail_to=os.getenv("MAIL_TO", ""),
     )
+
+    if force_send:
+        print(f"[SUCCESS] [검증] 메일 발송 완료 ({period_key}, state_history/delivery_log 미변경).")
+        return
 
     delivery_log[period_key] = {
         "sent": True,
