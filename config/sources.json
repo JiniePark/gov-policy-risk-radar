@@ -13,7 +13,7 @@
       "endpoint": "https://www.law.go.kr/DRF/lawSearch.do",
       "pk_field": "입법예고일련번호",
       "track_meta_fields": ["입법예고종료일", "시행일자", "공포일자"],
-      "last_verified_at": "2026-12-16"
+      "last_verified_at": "2026-12-22"
     },
     {
       "id": "assembly_bill_info",
@@ -27,7 +27,7 @@
       "endpoint": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn",
       "pk_field": "BILL_ID",
       "track_meta_fields": ["PROC_RESULT", "COMMITTEE_DT"],
-      "last_verified_at": "2026-12-16"
+      "last_verified_at": "2026-12-22"
     },
     {
       "id": "data_go_kr_lawmaking",
@@ -59,45 +59,45 @@
     },
     {
       "id": "kftc_rss",
-      "name": "공정거래위원회 보도자료/행정예고 (우회 RSS)",
+      "name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
       "domain": "공정거래·가맹",
       "type": "rss",
       "enabled": true,
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Aftc.go.kr+OR+(site%3Akorea.kr+intitle%3A%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
-      "pk_field": "link",
+      "endpoint": "https://news.google.com/rss/search?q=site:korea.kr+(공정거래위원회+OR+공정위+OR+하도급+OR+가맹사업+OR+전자상거래)+(개정+OR+시행+OR+입법예고+OR+행정예고+OR+제재+OR+과징금+OR+지침)+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+      "pk_field": "title_hash",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-16"
+      "last_verified_at": "2026-12-22"
     },
     {
       "id": "nts_moef_rss",
-      "name": "국세청·기획재정부 조세 보도자료 (우회 RSS)",
+      "name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
       "domain": "조세·세무행정",
       "type": "rss",
       "enabled": true,
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Ants.go.kr+OR+site%3Amoef.go.kr+OR+(site%3Akorea.kr+(intitle%3A%EA%B5%AD%EC%84%B8%EC%B2%AD+OR+intitle%3A%EA%B8%B0%ED%9A%8D%EC%9E%AC%EC%A0%95%EB%B6%80+OR+intitle%3A%EC%84%B8%EB%B2%95+OR+intitle%3A%EC%A2%85%EB%B6%80%EC%84%B8+OR+intitle%3A%EC%96%91%EB%8F%84%EC%84%B8)))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
-      "pk_field": "link",
+      "endpoint": "https://news.google.com/rss/search?q=site:korea.kr+(국세청+OR+재정경제부+OR+기획재정부+OR+세법+OR+종부세+OR+양도세+OR+법인세+OR+부가가치세+OR+상속세+OR+증여세)+(개정+OR+시행+OR+입법예고+OR+특례+OR+신고+OR+의무+OR+공제+OR+감면)+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+      "pk_field": "title_hash",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-16"
+      "last_verified_at": "2026-12-22"
     },
     {
       "id": "molit_me_rss",
-      "name": "국토교통부 정책/보도 피드 (우회 RSS)",
+      "name": "국토교통부 부동산·정비사업 브리핑 (korea.kr 우회 RSS)",
       "domain": "부동산·도시·환경",
       "type": "rss",
       "enabled": true,
       "verified": true,
       "reachable_from_actions": true,
       "auth_env": null,
-      "endpoint": "https://news.google.com/rss/search?q=(site%3Amolit.go.kr+OR+(site%3Akorea.kr+(intitle%3A%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80+OR+intitle%3A%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80+OR+intitle%3A%EA%B3%B5%EC%8B%9C%EA%B0%80%EA%B2%A9+OR+intitle%3A%EC%9E%AC%EA%B1%B4%EC%B6%95)))+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
-      "pk_field": "link",
+      "endpoint": "https://news.google.com/rss/search?q=site:korea.kr+(국토교통부+OR+도시정비법+OR+주택법+OR+건축법+OR+공시가격+OR+토지거래허가+OR+재건축+OR+재개발)+(입법예고+OR+행정예고+OR+개정+OR+시행+OR+완화+OR+규제+OR+공시+OR+지정)+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+      "pk_field": "title_hash",
       "track_meta_fields": ["pubDate"],
-      "last_verified_at": "2026-12-16"
+      "last_verified_at": "2026-12-22"
     },
     {
       "id": "kdi_eiec_rss",
