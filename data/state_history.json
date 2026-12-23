@@ -2856,8 +2856,8 @@
     "effective_date": "2023-08-08",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:232157": {
     "hash": "3ef57ea8d5b92b9a76eed80857569309632124bf413260602fb29e93a7924e09",
@@ -2869,8 +2869,8 @@
     "effective_date": "2021-05-18",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:206034": {
     "hash": "e0b2f0c4cdfea1fd6f175cad13798c97007ff0b6414ea251b659f35536646bf1",
@@ -2882,8 +2882,8 @@
     "effective_date": "2019-03-25",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:180715": {
     "hash": "dbf8b867b64640914671cbdce2ba72ecab945b65491aea8a3bfabc6fbfc5579c",
@@ -2895,8 +2895,8 @@
     "effective_date": "2016-06-30",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:140323": {
     "hash": "9d3c9f21122f9b280d4fd71efab2b5fddcd70862bdaddce8429eb5eee8007378",
@@ -2909,7 +2909,7 @@
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
     "last_status": "UPDATED",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:102121": {
     "hash": "77cb17d5e7997922b11f67bf4103fa1a246a702af2cfe37ee50adfa3e91565e0",
@@ -2921,8 +2921,8 @@
     "effective_date": "2010-01-25",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:86330": {
     "hash": "69c1458fc43ee7b5f213b008f56f1ff24cf0398fa6b9696a7258809631138f73",
@@ -2934,8 +2934,8 @@
     "effective_date": "2008-06-29",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:277805": {
     "hash": "5e57052063a38d061177b4eacb4dea330ef7bf3ebdaf47456124f5cf6a67e21b",
@@ -2947,8 +2947,8 @@
     "effective_date": "2025-10-01",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:266351": {
     "hash": "af6de10854d44562db3fafb34a9cc0d7f222cfcd9b6f023ecc3eca8303f168f6",
@@ -2960,8 +2960,8 @@
     "effective_date": "2024-11-12",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:264477": {
     "hash": "2c3248ac7f825103d2b72f24b3f44a77000a746a1f9599bffbe830f2f5fd7805",
@@ -2973,8 +2973,8 @@
     "effective_date": "2024-07-30",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:249727": {
     "hash": "aeb20cf63e3464a3c42213e596b0431a9f9a86adc6bd18d3b3319874eeba2ef9",
@@ -2986,8 +2986,8 @@
     "effective_date": "2023-06-05",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:235703": {
     "hash": "2d8e1aac5a0200258deae00b22d5aedabca1e6cc856a86e163d7c1df298df80a",
@@ -2999,8 +2999,8 @@
     "effective_date": "2021-09-29",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:209597": {
     "hash": "8e3a09a10d798b6b6f2328d5613d7e63135ed8d12926892eb2a6a29760fa5d4b",
@@ -3012,8 +3012,8 @@
     "effective_date": "2019-07-02",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:183817": {
     "hash": "63b6705b11b3de3db83496b6f95b9e8040c10d52816a7e65854c4feb1424895f",
@@ -3025,8 +3025,8 @@
     "effective_date": "2016-06-30",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:178674": {
     "hash": "d6bd45a5ad4241600c7f852771e0a3bf3f593741cab4538a6fe9de949aed6e61",
@@ -3038,8 +3038,8 @@
     "effective_date": "2015-12-31",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:166590": {
     "hash": "63e45dd78fc904c7378d236b7dc94845b8a5cdded8d09bf79b25bd814f47b04a",
@@ -3051,8 +3051,8 @@
     "effective_date": "2015-01-06",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:143184": {
     "hash": "ab08643152e1ef1c836f879b4f6156822a982a1aeb6a993ce0ac76dd52550c8a",
@@ -3064,8 +3064,8 @@
     "effective_date": "2013-08-23",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:135518": {
     "hash": "2848f782afd045e8d04d815c491093ae2f96f41eabbda7b9dd766f92933130bc",
@@ -3077,8 +3077,8 @@
     "effective_date": "2013-03-23",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:125535": {
     "hash": "98c0ca5ee6cda73ae4f7bd798551438bc67001546660c9e4ae8fec4ca928c5e5",
@@ -3090,8 +3090,8 @@
     "effective_date": "2012-05-23",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:121427": {
     "hash": "075a3a2031557c2a3dc1bb6fac9791bf826d06862ec309707afb7a03441d63c7",
@@ -3103,8 +3103,8 @@
     "effective_date": "2012-01-06",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:118667": {
     "hash": "ceb2309931a4b222ac3c8a8baf338a967ea11c74ac1171ae6973f0d6f41586a2",
@@ -3116,8 +3116,8 @@
     "effective_date": "2011-11-11",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:104835": {
     "hash": "5377c4faa18288ec093826ccdf7f520ab13276403417654e702d2626fcafe353",
@@ -3129,8 +3129,8 @@
     "effective_date": "2010-05-05",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:88753": {
     "hash": "3bd088752ec28826e1c2dd53ec7ee9d161d0a75edbb945dd034e71e71addecda",
@@ -3142,8 +3142,8 @@
     "effective_date": "2008-09-09",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "law_go_kr:eflaw:289579": {
     "hash": "c0ebdc9dd1361568f25bb4995fab344de785f2ecf555d58769a5f60254a46a5f",
@@ -3155,8 +3155,8 @@
     "effective_date": "2026-09-15",
     "legal_stage": "시행예정법령",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "assembly:PRC_D4D022AFECF441089AD948924DAE11": {
     "hash": "010c5943369bbb25a7d7c5eb74ce1568264db0015fb5c86ddd754408683a8f27",
@@ -3571,8 +3571,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:3f5f5270df293fcc": {
     "hash": "f3d8826efe4b690f2a67008973df9911a498da648ba2bc02039f5f40a5ec01a4",
@@ -3597,8 +3597,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:49c9b2dfa10edeaa": {
     "hash": "b371771368e09f5f365170ee90b3c8d926095269920b5030554b3c71c5f5aad0",
@@ -3623,8 +3623,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:5da9fdd1513bb98c": {
     "hash": "6bbd95133875ea6aa56c22d0d6a94eb4c3c5fcc326fca2bc7b7717ca70a644c4",
@@ -3636,8 +3636,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:41d417a9aaed0139": {
     "hash": "5ebe7f85bf8fd8eb2dede462009a65f6b829df76ed3f671df564e0ab2bad1f19",
@@ -3649,8 +3649,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:69fc0f45b5277c3a": {
     "hash": "b6628a483f586f7281d3ad05c14b098083638377ac6cba3b3674476bbee91706",
@@ -3675,8 +3675,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:63d4250d82aeab2d": {
     "hash": "35dad58263c658ba26a0f9e70f8dfe2b2ac857f9e8b2c6c6678d02b1d19889f1",
@@ -3688,8 +3688,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:009bff1181235a1a": {
     "hash": "c24471bb688b25a4f5f951107d9073b7c5c45533372e627c1016e6e4925aff86",
@@ -3701,8 +3701,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:6ebab75d05358274": {
     "hash": "3cb4793f6d1823eae939d4097958ee4ad9fe6d20354f1d95821af8ff5028d407",
@@ -3714,8 +3714,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:f38f59b57f5a2303": {
     "hash": "c4814fe223ffebd767ae0679a54971f2476c73b28dc825a1a39ed8666677a612",
@@ -3727,8 +3727,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "kftc_rss:gn:3b33e6ddefebfe13": {
     "hash": "9d7842f7de917b9542672841b7fa7d661f53d7f9fa9f2817b98e17fcf32bca0a",
@@ -3844,8 +3844,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:989895e0e0de6e17": {
     "hash": "0e519faaf717924efb5e4d77f3c8bf783d70844c60de4f48efec6742b205145b",
@@ -3884,7 +3884,7 @@
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
     "last_status": "UNCHANGED",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:d5b1bfd47a4840f1": {
     "hash": "6fc934d6b062ef65e61d7eca6b5a38651e6e8ddcb533c7c36d167d278c2901f5",
@@ -3896,8 +3896,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:beef49afc8760f44": {
     "hash": "69a3c18fa3622addeb127e887b2e2fbf7ed265a2f0d17db1c987317dd60d2d7b",
@@ -3935,8 +3935,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:a74a69980fce9e2d": {
     "hash": "e669a2367e1a23e52b69b0a7167cbac7a7a0ae5ee388ef489b96952e215d723f",
@@ -3961,8 +3961,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:430bbf3fc2c399f9": {
     "hash": "a969042c5e2502caaa4a4921af1606e4643fa704e023e9027a8b6e68d99a3b78",
@@ -3974,8 +3974,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:9510f01f522e8d1c": {
     "hash": "205c33dde4f97bcad670a6f5fe38cc7645218cdb92e0b2370aa55c3225618aaf",
@@ -3987,8 +3987,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:ed8d797d04d281c6": {
     "hash": "58004fb7ceaafd3e0ef030b83d27d9ddad4892190cac512d9f8f9aba2a2054a6",
@@ -4000,8 +4000,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:edafb4c957af9d78": {
     "hash": "7f4be5dc034b0d3709645e55caf32ab39111f3e9adb0e0e38070db27f807cbe4",
@@ -4013,8 +4013,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:d2923bb7d9b3044f": {
     "hash": "121347cd95390a9742257cbe18570cf5a6ab231a6061aff00bba4ed5ed2a21e9",
@@ -4026,8 +4026,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:b73dc9bbd456982f": {
     "hash": "8b823e1e068b84aa1bd0bb3f1a56744694eb5d222c62c2bd470f3c6cd10b312d",
@@ -4039,8 +4039,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "nts_moef_rss:gn:989e91bd80468232": {
     "hash": "00a664d4f7eb70bb7a8ed53794e0118fa177fcd5cae7b076db299841080a023d",
@@ -4052,8 +4052,8 @@
     "effective_date": "",
     "legal_stage": "부처고시·보도",
     "gate": "ACTIONABLE",
-    "last_status": "NEW",
-    "updated_at": "2026-12-23T08:04:50.167883+09:00"
+    "last_status": "UNCHANGED",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   },
   "molit_me_rss:gn:5874ad2e48db1b0b": {
     "hash": "c9ef3ed1b5c5a1b9fbea7bbd727449dc78254ea8be058e01e78414d1a6108df9",
@@ -4275,5 +4275,642 @@
     "gate": "ACTIONABLE",
     "last_status": "NEW",
     "updated_at": "2026-12-23T08:04:50.167883+09:00"
+  },
+  "assembly:PRC_4977C0AD0D064AB0AF7CF1F6E2CE71": {
+    "hash": "181351dc3a5b1e154cc8007b7d0b3006133d9d720a7b1261386142d71f62269d",
+    "title": "새만금사업 추진 및 지원에 관한 특별법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4977C0AD0D064AB0AF7CF1F6E2CE71&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_AFA4A1D5922E4EBB8EF75B000EE658": {
+    "hash": "e6fd1365214258c90daeee760dcd5a96285d7031e8baa3fae72a61f1bceb3e43",
+    "title": "한국은행법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AFA4A1D5922E4EBB8EF75B000EE658&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_4B126A276C1D4C6C9A28C07CD6F634": {
+    "hash": "aa634719d5dbb66f3ef6d42085a2535aa25d7d8a581e93151183f236ad4f8e00",
+    "title": "중소기업 인공지능 활용 촉진 및 보안 지원에 관한 법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4B126A276C1D4C6C9A28C07CD6F634&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_B4709F326E5846D6829CF7DBCA494A": {
+    "hash": "576042562d22a21f9d3a8230d2a48e86e85af4cdf6efb498c15809aad4aaefbd",
+    "title": "부정경쟁방지 및 영업비밀보호에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B4709F326E5846D6829CF7DBCA494A&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_753CE81A1FED42D68294875AC5C71B": {
+    "hash": "3a34646ae7f39407d0f31382340ea2193ccdbc949c81ce8358b6f3e6cd72eb72",
+    "title": "항만운송사업법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_753CE81A1FED42D68294875AC5C71B&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_0C9C602A776E45F4B01D0D103620EE": {
+    "hash": "a6c2112603f8eda58131a8aa2bfebb26d28f7d53abc22f12893a6a47026afaf0",
+    "title": "재외동포기본법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0C9C602A776E45F4B01D0D103620EE&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_Z2Y5Y0X7X2F1G1E1F2D9C5C1Y6Z3X7": {
+    "hash": "0d55102a8f01e40ad0356cb9761eb009720221aaa198a4cac972130928a5cd6a",
+    "title": "건강기능식품에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2Y5Y0X7X2F1G1E1F2D9C5C1Y6Z3X7&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_C22ED5509B434292B852FA42F8D72C": {
+    "hash": "dd20d44efd0cffc72c36ddf814066f6afd364af40453e51f70e73484076f0ef5",
+    "title": "박물관 및 미술관 진흥법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C22ED5509B434292B852FA42F8D72C&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_88F3A20467C9494BBBD2D2A9F3A917": {
+    "hash": "89bc4816d2938f0ec695bc638c77463a0b2b52c69dd36753e6e34ead913d6da4",
+    "title": "6·25전쟁 납북피해 진상규명 및 납북피해자 명예회복에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_88F3A20467C9494BBBD2D2A9F3A917&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_A86471B1021A4E03B15748AF4001DF": {
+    "hash": "0ac8232f647f3facca56edfff1cd284df2ab549de570bb5ef749b62e52483545",
+    "title": "북한이탈주민의 보호 및 정착지원에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A86471B1021A4E03B15748AF4001DF&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_331130D30ABA40B4B903D665BBDD64": {
+    "hash": "e69ed8e900e3fd63dd1f7bd555fbda8fb796e53c6fe09b3bfc6c185b9ff94f7d",
+    "title": "민주평화통일자문회의법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_331130D30ABA40B4B903D665BBDD64&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_2E08BACA1EEB48F2873D94BD607AD3": {
+    "hash": "3ee5b57f92335d70c5772ef776c8f740840fee789db48dd0bb187ec75d74a6b8",
+    "title": "공연법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2E08BACA1EEB48F2873D94BD607AD3&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_D511508692724642AE46AF59E61D37": {
+    "hash": "1fc29b90c3ea2876defecaee71d92628ac4b360022d7c937ad0ce519878e0f2c",
+    "title": "특허법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D511508692724642AE46AF59E61D37&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_01688772CAC2411FA1AF33245BEA81": {
+    "hash": "3a3ce02811e1b0a8bb4b3de64a316ac31dd6ce48b5eb574704a617d0b98cf755",
+    "title": "한국수화언어법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_01688772CAC2411FA1AF33245BEA81&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_A684A021F47E425D8EAC8D487997B3": {
+    "hash": "bb40f6e60909d38e5a4905ce57e6696646dff01e3649c52b81e4d8cfdfdb6a21",
+    "title": "공공외교법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A684A021F47E425D8EAC8D487997B3&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_1EDF78A6D75F422DB8CFABE471856F": {
+    "hash": "ead909b63ea17b9540b160741bbf90f398d63367e19bb6f64b01587f6565d7c9",
+    "title": "수산생물질병 관리법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1EDF78A6D75F422DB8CFABE471856F&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_33366CB4A68C4516B01749E5AA6DE7": {
+    "hash": "1553309b53127d38e449ff4e30436d079922a57a489920231e6fc6a30aa11c42",
+    "title": "선박직원법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_33366CB4A68C4516B01749E5AA6DE7&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_5A08550CE8F54087AB2B15F979892D": {
+    "hash": "f6333d269c8676662ee7f1a2cea6ca1ec3b94802a3ff70ff1135c74aecc1db5a",
+    "title": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A08550CE8F54087AB2B15F979892D&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_07DEB401D4F74103A46D031F12AAB1": {
+    "hash": "9f0df0ba88ea66542e132943478b69a65c97cd94f1270d654df867e1528964a1",
+    "title": "노인장기요양보험법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_07DEB401D4F74103A46D031F12AAB1&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_31C5022C7FC74619AF2CBC2B06B24F": {
+    "hash": "5fa26bcbec07b9c7d8e3603d78bfd4ac9c441f3b73a28171ee67caeff4c2e8e1",
+    "title": "통일교육 지원법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_31C5022C7FC74619AF2CBC2B06B24F&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_584DD86A7AB7480FA2086D23AB62BD": {
+    "hash": "eb1d4f1cc71ccc5150759e74e0ae20de1a59daf260cd6fede204d7eb43ef7c4b",
+    "title": "해상교통안전법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_584DD86A7AB7480FA2086D23AB62BD&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_AE84CD8BC98C4DE38B9052EF9F4CD8": {
+    "hash": "d714b60a5f3cc811cdc152562194c236875b6feaffa807393c17c8fe2a485028",
+    "title": "국어기본법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AE84CD8BC98C4DE38B9052EF9F4CD8&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_56C933800B894C789ECCDC92C983A5": {
+    "hash": "eebd75e4f1002ec463073ab4a6a968f59814fed4496cf4378da92486c586edff",
+    "title": "독점규제 및 공정거래에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_56C933800B894C789ECCDC92C983A5&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_816F69E691D84CA0989BB10D1C125E": {
+    "hash": "7f0802d74a974c7dfc7cff992c2eed91f82c45ef49dc4c848a78e23ab99e2134",
+    "title": "공공보건의료에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_816F69E691D84CA0989BB10D1C125E&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_E42D2C902B5A42D9B3A5170356DBFC": {
+    "hash": "705d787aa62c684f99d62d4b02a3f4d0f3beffd22768552e055935e44c9d5d1c",
+    "title": "경륜·경정법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E42D2C902B5A42D9B3A5170356DBFC&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_E12D556292B843A999B502B73E0661": {
+    "hash": "fb0e0e070b921e7031355b84fd37cfeb4f507b7f1c3cdafe51f0ef2154d9d829",
+    "title": "국가유산수리 등에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E12D556292B843A999B502B73E0661&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_408C79A4F9F64A1B893AA370253CC3": {
+    "hash": "f7f1deba70ef06640169fde48df076895e55167ae2994751c7cbbf0c6d2bcfda",
+    "title": "치유농업 연구개발 및 육성에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_408C79A4F9F64A1B893AA370253CC3&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_6B7CB973A2AA43B182B9D398BA5357": {
+    "hash": "2bf306680fac244084aed35dd00f8cca510e99180fa3a434ccee921ec4d5fa04",
+    "title": "필수의료 강화 지원 및 지역 간 의료격차 해소를 위한 특별법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6B7CB973A2AA43B182B9D398BA5357&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_2F45BA85D8BB45D1A1AF353F497169": {
+    "hash": "4f2780687207d9c5e1f4de08b727b5bcd5a6298c30f134d0b7877421e81bf2fc",
+    "title": "잡지 등 정기간행물의 진흥에 관한 법률 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2F45BA85D8BB45D1A1AF353F497169&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "assembly:PRC_13F6E43B9BD64AC0B8D49767A532D6": {
+    "hash": "edc94f5ff142e2529f3a9098de2bd0bb5a89537dc58490ef1db3a3195d6a2e9b",
+    "title": "농어촌정비법 일부개정법률안",
+    "source_name": "국회 의안정보시스템 (의안진행·소위/본회의)",
+    "domain": "입법·정치일정",
+    "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_13F6E43B9BD64AC0B8D49767A532D6&ageFrom=22&ageTo=22",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "발의접수",
+    "gate": "DROP",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:9f6f0a4e56beb29a": {
+    "hash": "6b913cd5ddc6cf625b236df2aad0355dd851e72e7e262471376e6b4abaa4beac",
+    "title": "부당한 지원행위에 대한 건 심의절차 개시 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnE4NWZtV3UyVXRBejBuTjNaT09oS2E0MWVxbzNjNTZoRGdGUWFIZFZpcmQ5eVpScl83T21zT19HZElsX3lDcTc4LWs1U1ViR3ozYjJXX2c4VmZodnBMMmR2RUc1cUtQNlA4SVZsUjRldHRVM3hMY1BxdktlWlVkUzlTckJRRy1BWmdNdEZKbUpMQVlaV1J1YWZPRHFKU2d1OFd4N05yU3BSTk5PbzlvdjUtWFdJdENRaF96ZHllQ3A1WTdrTVpweG1HV3M?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:afeeb7fdfacdf2c7": {
+    "hash": "a56f3b323bc1ade336ce8aacdd194efaa668b1c843a416d2c2cdb5d2c397557a",
+    "title": "2026년 공시대상기업집단 공시 이행 점검 결과 공개 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVExWWlRNbEhLWV9vaGt4QTJTQm94aTRyZUNEc2toVzUyVXFjOUl3TjQ4M0tLQmFtTXduWnZMMUxsc0pMY0ozc2o1MWw2Z19NbGU1ZUZDbzM4QVdtcklxVUF0ZGhNXzg1V2dhelZ2U0NMajUyZWM3SnpxX0FaeEMzVlZZdnBaeElTOWlTTE9hSGN5M0xzNWVycjczUmhCLVotaGFXY2t5WWxqcFJYS0praW1pVlJZTHNRZXBBSER6SVpmaDZiS3FLTFRkSFo?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:b4105909baf92a50": {
+    "hash": "a135bdc55e249123049bd810b38071e3afec80af37705fcadaa9023b722b23d1",
+    "title": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVUt4V045bjQwUnV5ZUZRRG14Qkd2Vnc2djBhd1A1YlVjS3JsbkZHczB1T2l5NlRqcVcteGFreEtEZElSREpiQ215VDFRdDNUWWJ6aVBwUFhsbHludEJLSXczTnoydVVVR2RVQ2FIbURXanNvXzJIV25mcFVRX3FqNk1IR1g5ZURDNUVrSjlBdkVHaEZHd0wtM2pLMEQ5VU1XTExWS1ZGU1dYSk42Qmw1NXRFNzNEOHp4ZWxLakI4QXM0RmIzN2NKUng0aTVVYXZkZDVJRkV2V3lOcHNXMkRPZEYwUTZOZDl1U1BB?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:47d445504ed80940": {
+    "hash": "ddb4529fff306e64f58795cf0a98fe41e662af1a428cbc719e297c152309d3f6",
+    "title": "국토 균형발전을 이끄는 광역교통, 지방권 투자 대폭 늘린다 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBweER5WUxjMjNNV3JfdUxETENrVjdTYjhuR2pLWDFzUTF4UjJ1a0pRaDFVNmdwT3ZiOWNkLWs4OG9qMzYxOWpFaTlRczg0enJBcFJEelJTR3Z6NUhqa1VqS2xoM1J3NUNvN085Ymh6ZEtsMWdL?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:0e80f565d41a5b3f": {
+    "hash": "eadef94471a7d6c08f58a923a77fb74c56784664c5d64d4a513c683c9939f47c",
+    "title": "3개월 이상 빈 공적임대, 소득·자산 상관없이 무주택자도 입주 가능 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUThGeFhmQndnSS1WWWN2VWw1NFFIcU1PQVdpTzQtNmFyc1hiSkRRcjQzbDN6RlVXT3NTOVFHSzFqUzJOdXE1ZnlBclFQMEdiN2dfRzd1TmlESTN6VmlsUDZGVE1CM2hIc19vWldhUjdlT1c1YXVSLWZzdjlQWnRHTWpZQXlPenY4OUE?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:2d1c3553c7f5aea3": {
+    "hash": "3365fc69a49d14fe54d6ca1290d58d13ef978401c210a16601fce9b5bcca1631",
+    "title": "(보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2NSZExqMHB1R0NDMncyWVVzYmpvRlpJQzBxeVNza09iU1d6M0hGak40RTh2bkZRdTBBSFp1ZllVRkVRdXRrdkdzdUc2RlJLRXpnRk5kWXhuY004TWNiUkhSRW42SnRyUVp3Rnh1SzdSbkxPS25ueldWYlFCTlV4WVdlU1BlTnJjTWxJZkFB?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:131983757b9b879f": {
+    "hash": "6d81aa08a1dbb10260c9f5da746eb4f4aed3e2b34274b1411d88b6dbd9f9e5ee",
+    "title": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWxOQkVfN2JhcUZ5NU5YeUVUWnlmX1ppOXQtaTBzdDVUODJycE5GbXR2U2pTdG44ZUdzT0NXdE1Bb1VaT1ZrSzh1LTJfSUJiR3lEOC00TUNiV3ZPVGN2NE90aDRtNE04MGZsVFQ2WXl1SVUzSmhTQlRQdzU0Y2RNbEZLUW0xZXBWUFdr?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:df182b42009889f4": {
+    "hash": "9c81c8c76503172a4ed287b33574095c893e5979c4ea12985b2e6c26e3abcf8a",
+    "title": "해양경찰청, 현장 중심의 기구·인력 확충으로 해양치안 대응 역량 강화 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUpUeHEteXA0MlFrUkYxcEpqR2VaaDJxaU5XOXdjSHozNEhUaUFUSHh4djJjbXFCWTVqaWtRWDBheWV0bThkU2k1emtLaFVMR3NGaUhuWll5SDduZnJfXzQ1NjlDMHd5V25Ud3gyUThtc05MRUNsa0c2NlczWmcwSXN1YjE4NGhpNkY4?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:74fdf5c98616d74c": {
+    "hash": "6dd03440d9ad049ec6dde54d29ba889ce9b93e7bfefe720a711800ceced6e22b",
+    "title": "'흡연의 끝은 폐암'…답뱃갑 경고문구 더 강해졌다 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeENTUjQ2eUtIY2ViLUlwSVl6VDRxa0dOUVNTMnRvdXFrcnl3Y3otSG1QVWw4U0lYaXZuU2x4UGpsRk1BUE4tMGZRNC1mcXg3elJDUnQ5U1M5ZU13X1FGcVZGdEV5NkRGaUFWTDBCRHV6OTFPV003RGk2NW9wSjdSRUk2eVljQ1RrS3Fv?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:2bd02f1e6d1a6a6c": {
+    "hash": "c80b538743115541da70c7078691417f7c61cc80c595fa1ca79fe78e37ae7331",
+    "title": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zelIzQmpZU2ZHckVaRGxETmZ6czNrSWJNQlNMb19Ecmw4ek5VcUtMWWdKSTZrRlNycXlEano3Tktyb0lDb2phdGt5VnR5Nkp6VW10akhacE5vdEpRTEMxN283RlVWblhtcWZvYWNtZ1JHTlJn?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:cc773167cb8ad705": {
+    "hash": "75becc8c7ac8bd9935ec62a91806dcbc0305caa598aff81a5739fb6d9241e6dc",
+    "title": "김영훈 고용노동부 장관, 제14차 아세안+3 노동장관회의 참석 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU3R0ZUU5emRJMUNqazJaWDZFZUwxYjdUQXdnNk8zWmJ1U053dm91MXh3eU1pSVJRSzY1eTVTRHE2VkU1Wk1LZ2JDQWpUNWxaaVBwbnNwLUpRVHJqR0E3Q3dkd1FXWkQxYnJyVjJiU0ZGLUFjZEhoMEo4QTdwVjZ5eWdEQzV6V2dYdGtGNkxjQ0FjTnEySTBOT29tOWpONS1PZXNGWGRsZXEtOXNpT2p0Nm5ZMnk2S3BxNXhYVjdKTWZxSnozY0stS0EzWENIcGItWHoxUlZvZ1gtUEliWDNqV01IMC1ZZ19mTFpN?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "kftc_rss:gn:48aba49b63f4a68c": {
+    "hash": "bfc35f966aca14cc63c113f9757f8ddc1872c758f440b30ea0f07ef006245564",
+    "title": "전국 지역인재 9급, 259명 최종합격자 발표 - 대한민국 정책브리핑",
+    "source_name": "공정거래위원회 정책·제재 브리핑 (korea.kr 우회 RSS)",
+    "domain": "공정거래·가맹",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk1Xak4tdVpIcjR1LW5mZGEteXE3NmxQdnMxelc1anNiRlVNbF9aR2lGZXRuaVRkYnUybnlWQjg5aWpHYVlvM09Za1Vxbzg2ck9IbGI5Z0h2aW9iU0JOWlBpcFQ3UXo5cUxHdHZNQU9kX2s0Smo5M3ZZM1BWdzZPNXNLX1Brb1hUcnZF?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:c07c64238cd1e00d": {
+    "hash": "9fa68caf47424812e60ed799bd71adfe9a967ccc56e2b1cdb5223a753d0d9f5a",
+    "title": "중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpmLWU0NGdZSzFTUkN1TEkxWkNwaV9MYVlkdFJfUnJOQ2ZpQkRIZ3ZUUndfVHM1RHBSRVZpSVBBRWE4dWZsZzlyc3NaV0FWc0o3eDBpYnFwTmdRTjR5NjlwcG1WUDFxTEx2aWZzNklndnlTUG1adW00U241ZUh5SWZubmYwQnA3QlE?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:4b265e9cb7868238": {
+    "hash": "3818de15931ef7639d639a87c54b91498c0b19b38ccc6ee4b996e8c5b8dc7f20",
+    "title": "공공기관운영위원회, 민간위원장 주재 첫 회의 개최 - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcllzdkcwN1FYWm1SQUk4R1FhUWxSbEpkZXlTRW9vLTlvdHgxcUtydlR4QktRczlDc2xrSFRlU3NfS1ZOZTNXWmpUUWRFSzByREhnVlpMQjNVQ1pNbXplM1F5NGlLeHRxQ0VBdmJEMVh0MDlpSWw3LUQ2V1dLTUd3VlFUQkxFZDdXZ0RSY3hzRlBtc3BON1h2aXRKU0dqemU0MGJuamlob1pucXo1ZlRYN2FETjQ5dWt4UjlTNmx0ZTFzTm5GRTNOdG5yNjQ?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:839351bcfa132d45": {
+    "hash": "c98af5a78bc64bda1d1bcb1d13b20daa6d0da6c110bb24ab2c738f68f435d909",
+    "title": "(보도설명) 정부는 서민금융 지원 확대에 한은의 발권력 활용을 검토한 바 없습니다. - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzl1TFhHSkhuZzJFenJqNTVqUHpYVF9XOFB6WC0wODc4dzJJRjVEVnBLMjB4cFBpUl9xN29UVzU0YkIyQXY4LTFzWkRXTEFNbGxjclZXcjl4a3hIT3E5VVRNU0RnRkxOWmh5MGk3WExjQ3Y0ZUZxZkd1ZXZKRFJmbnRZb0xXLXNVblpCVmpB?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:057856d84350223b": {
+    "hash": "d7a243b6ff3307e76826f108f8b5a0c92cff13b3c544dfca62ae558bf80aca60",
+    "title": "청년의 지갑을 지켜주는 알짜 세금 혜택, 놓치지 마세요! - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQklLX3ZlUXh5VmZQZ0gySGtTb0ptRElVZ3lmSzE2OU5QeFVfU3d1VW9fNEQ3SGh3Zko0MnFUUExacXd0MHBaLU5nN1ZzMW83T1gtZW1Dd21qSG5VV2F0RndwMnBfU3pGUWhRSHFGRy02c3loMXVicmduNzV5cmxFN2ltMUZoR3NBMFMyaWQ2R3FXMmlVVjkxa1BfZHhuNUhrVkJlUXJLTQ?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:f532021cc70607f0": {
+    "hash": "76465be0a1f8af982f54e1546af661fa1a74319296f6d9f29475b7f2c533a4d7",
+    "title": "중부지방산림청, 소나무재선충병 방제 현장점검 - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWl3VWVZRm01RlNIWW9SVnFybk1wcFNkZ1ZBNk1ZcnVuR09xNzc0TjFFTl9wNFg4QkowWkVoc1pMMWNudmFRdWl2bE9tS2FMQ3Z5TkhCS1BfN05leHB5aFhmc0F6NktQdEhQMkRRbU1MWFp4YWZjUHB5ZXFZcnNsZEhKNFJ5eXRnblctaXFZRTY3Zw?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:9cde634fdc29663e": {
+    "hash": "d24d62ee75664d31b2b930769d13ccf4208adf2af6e54b0e809089e20c15741a",
+    "title": "민간 혁신 기술로 국방 난제 해결한다... 룬샷 경진대회 최우수 연구과제 선정 - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDQweldSWUROeGtGNWJHcjlacUlGTGU5MTFIanQzMWRaN3BZSXdGZlZtWHJ1NnJESF9QSTZrbTVNeEFRWU1LaFFaUWNtd0loaXJPTFNCUVpJLW5MMkl4ZUwzcWxLMGl5SngyZHJnYU9ycDlvZ3JVNS1Fb1B0ZWF2UC15YWhob0NzczBGMWF0UzZRUQ?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
+  },
+  "nts_moef_rss:gn:bae140ff6da78194": {
+    "hash": "e13322e04504b6f64ce293d837d74b11ad2ba19570ae4d9b9f56e4b239ac45bf",
+    "title": "2027년부터 약 100개 저축은행, 카드·캐피탈사 복지 위기가구 발굴 함께 나선다 - 대한민국 정책브리핑",
+    "source_name": "국세청·재정경제부 조세 정책 브리핑 (korea.kr 우회 RSS)",
+    "domain": "조세·세무행정",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblNYTURPNUprM1NpaVJOTHpPdXV4ZTFHZVNVcmFGQXc1M190Y3ZFM01TeWhrZV96T0Mzd25FMEdhdkpPakQ0MldRbWhmYmx1SG9rLS1GY2FSWHpodkVob25OQ0NhUWcwOWQwN1hOVHM5ek1EcjF3U1hPYzl0U1NtcG1aSVFJTGtzdElIUXRqZkRBdw?oc=5",
+    "deadline_date": "",
+    "effective_date": "",
+    "legal_stage": "부처고시·보도",
+    "gate": "ACTIONABLE",
+    "last_status": "NEW",
+    "updated_at": "2026-12-24T08:09:53.669194+09:00"
   }
 }
